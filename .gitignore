@@ -1,0 +1,5 @@
+*.csv
+*.db
+DoD_Contractors_env/
+__pycache__/
+*.pyc
